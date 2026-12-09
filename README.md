@@ -29,6 +29,7 @@
   <a href="https://www.youtube.com/@MichaelRusinek">YouTube</a> ·
   <a href="https://x.com/mrusinek_dev">X</a> ·
   <a href="https://www.linkedin.com/in/michaelrusinek/">LinkedIn</a>
+  · <a href="https://www.kaggle.com/michaelrusinek">Kaggle</a>
 </p>
 
 <p align="center">
@@ -60,6 +61,10 @@
 | **PathDrawer** | Unity 6, C#, Burst, geometry | [Tool case study](https://portfolio.michaelrusinek.workers.dev/work/pathdrawer/) | [Source · MIT C#](https://github.com/Mr444-dev/unity-trajectory-pathdrawer) |
 | **OmniTwin** | Unity 6, .NET 10, Roslyn, Windows AppContainer | [Official hackathon gallery](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4371) | [Source](https://github.com/Mr444-dev/OmniTwin) |
 | **BOHEMIA-ALIFE** | C++20, Win32, CTest, CRYENGINE 5.7 adapter source | [Runnable demo and project evidence](https://github.com/Mr444-dev/BOHEMIA-ALIFE#run-the-live-demo) | [Source](https://github.com/Mr444-dev/BOHEMIA-ALIFE) |
+
+### Applied ML
+
+- **Playground Series S6E12: Predicting Employee Attrition** — public submission ROC-AUC **0.83624**. Five-fold stratified validation compared regularized logistic regression (mean ROC-AUC 0.83103) with shallow boosted trees (0.83513). [Competition](https://www.kaggle.com/competitions/playground-series-s6e12) · [Kaggle profile](https://www.kaggle.com/michaelrusinek). The analysis notebook is private.
 
 ### Hackathons & rapid builds
 
