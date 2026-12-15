@@ -32,7 +32,8 @@
   <a href="https://www.linkedin.com/in/michaelrusinek/">LinkedIn</a> ·
   <a href="https://www.kaggle.com/michaelrusinek">Kaggle</a> ·
   <a href="https://mavenshowcase.com/profile/d8119340-d0c1-702c-d13f-ab6959d273e3">Maven Analytics</a> ·
-  <a href="https://public.tableau.com/app/profile/michael.rusinek/vizzes">Tableau Public</a>
+  <a href="https://public.tableau.com/app/profile/michael.rusinek/vizzes">Tableau Public</a> ·
+  <a href="https://procurescope-michael-rusinek.streamlit.app/">Streamlit</a>
 </p>
 
 <p align="center">
