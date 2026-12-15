@@ -24,7 +24,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mr444-dev">Primary GitHub profile</a> ·
+  <a href="https://portfolio.michaelrusinek.workers.dev/demos/">Browser demos</a> ·
+  <a href="https://huggingface.co/Mr444dev">Hugging Face</a> ·
   <a href="https://gitlab.com/Mr444-dev">GitLab</a> ·
   <a href="https://www.youtube.com/@MichaelRusinek">YouTube</a> ·
   <a href="https://x.com/mrusinek_dev">X</a> ·
@@ -33,7 +34,7 @@
 </p>
 
 <p align="center">
-  <strong>Open to Software Engineer, Unity Developer and C#/.NET roles</strong><br>
+  <strong>Open to software engineering, Unity and .NET roles</strong><br>
   IT in Business · Master’s student at Wroclaw University of Economics and Business<br>
   Wrocław, Poland · <a href="https://portfolio.michaelrusinek.workers.dev/cv/">View both CV editions</a>
 </p>
@@ -49,10 +50,11 @@
 
 ## Merged open source contributions
 
-I contributed [15 merged pull requests across 12 external repositories](https://portfolio.michaelrusinek.workers.dev/open-source/), including code changes and documentation.
+I contributed [16 merged pull requests across 13 external repositories](https://portfolio.michaelrusinek.workers.dev/open-source/), including code changes and documentation.
 
 | Project | Change |
 | --- | --- |
+| [Roslynator #1864](https://github.com/dotnet/roslynator/pull/1864) | Fixed RCS1013 for member references and parameter types in XML documentation. |
 | [CAP #1823](https://github.com/dotnetcore/CAP/pull/1823) | Changed PostgreSQL cleanup to skip rows locked by concurrent workers. |
 | [Arch #322](https://github.com/genaray/Arch/pull/322) | Fixed a race in ECS component registration and added a regression case with 32 concurrent callers. |
 | [Stride #3801](https://github.com/stride3d/stride/pull/3801) | Disconnected the event handler when an instance component leaves its processor. |
@@ -61,19 +63,19 @@ I contributed [15 merged pull requests across 12 external repositories](https://
 <a name="mr-work"></a>
 <h2 align="center"><img src="docs/assets/icon-layers.svg" width="28" height="28" alt=""> Selected work</h2>
 
-<p align="center">Selected projects with case studies and public source code.</p>
+[Open all seven browser demos](https://portfolio.michaelrusinek.workers.dev/demos/) · [Complete project catalogue](https://portfolio.michaelrusinek.workers.dev/work/)
 
-| Project | Stack | Case study / official page | Repository |
-| --- | --- | --- | --- |
-| **Blackbox** | .NET 10, PostgreSQL, Kafka | [Order workflow and replay](https://portfolio.michaelrusinek.workers.dev/work/blackbox/) | [Source](https://github.com/Mr444-dev/blackbox) |
-| **CloakDesk** | TypeScript, React, Firebase | [Review flow](https://portfolio.michaelrusinek.workers.dev/work/cloakdesk/) | [Source](https://github.com/Mr444-dev/CloakDesk-BuildHybridAI) |
-| **Arcglass Engine** | C++20, Direct3D 12, HLSL | [Engine case study](https://portfolio.michaelrusinek.workers.dev/work/arcglass-engine/) | [Source](https://github.com/Mr444-dev/ArcglassEngine) |
-| **ProcureScope** | Python, PostgreSQL, dbt, Airflow | [Data pipeline case study](https://portfolio.michaelrusinek.workers.dev/work/procurescope/) | [Source](https://github.com/Mr444-dev/ProcureScope) |
-| **QuantumBody** | C++20, rigid-body physics, CTest | [Physics case study](https://portfolio.michaelrusinek.workers.dev/work/quantumbody/) | [Source](https://github.com/Mr444-dev/QuantumBody) |
-| **Blackhole Compute Simulation** | Unity 6, HLSL, GPU Compute, Burst | [Simulation X-Ray](https://portfolio.michaelrusinek.workers.dev/work/blackhole-simulation/) | [Source](https://github.com/Mr444-dev/unity-blackhole-compute-sim) |
-| **PathDrawer** | Unity 6, C#, Burst, geometry | [Tool case study](https://portfolio.michaelrusinek.workers.dev/work/pathdrawer/) | [Source · MIT C#](https://github.com/Mr444-dev/unity-trajectory-pathdrawer) |
-| **OmniTwin** | Unity 6, .NET 10, Roslyn, Windows AppContainer | [Unity digital twin](https://portfolio.michaelrusinek.workers.dev/work/omnitwin/) | [Source](https://github.com/Mr444-dev/OmniTwin) |
-| **BOHEMIA-ALIFE** | C++20, Win32, CTest, CRYENGINE 5.7 adapter source | [Runnable demo and project evidence](https://github.com/Mr444-dev/BOHEMIA-ALIFE#run-the-live-demo) | [Source](https://github.com/Mr444-dev/BOHEMIA-ALIFE) |
+[Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab)
+
+| Project | What to try | Implementation |
+| --- | --- | --- |
+| [Blackbox](https://github.com/Mr444-dev/blackbox) | [Replay a delivery](https://portfolio.michaelrusinek.workers.dev/demos/blackbox/) | [.NET 10 · PostgreSQL · Kafka](https://portfolio.michaelrusinek.workers.dev/work/blackbox/) |
+| [QuantumBody](https://github.com/Mr444-dev/QuantumBody) | [Explore the replay](https://portfolio.michaelrusinek.workers.dev/demos/quantumbody/) | [C++20 · Rigid bodies · Canvas](https://portfolio.michaelrusinek.workers.dev/work/quantumbody/) |
+| [ProcureScope](https://github.com/Mr444-dev/ProcureScope) | [Explore 142 notices](https://portfolio.michaelrusinek.workers.dev/demos/procurescope/) | [Python · PostgreSQL · dbt · Airflow](https://portfolio.michaelrusinek.workers.dev/work/procurescope/) |
+| [Retention Signals Lab](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) | [Adjust the synthetic cohort](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) | [JavaScript · Logistic regression · Model evaluation](https://portfolio.michaelrusinek.workers.dev/work/retention-signals-lab/) |
+| [Arcglass Engine](https://github.com/Mr444-dev/ArcglassEngine) | [Compose a scene](https://portfolio.michaelrusinek.workers.dev/demos/arcglass-engine/) | [C++20 · Direct3D 12 · Scene files](https://portfolio.michaelrusinek.workers.dev/work/arcglass-engine/) |
+| [Blackhole Compute Simulation](https://github.com/Mr444-dev/unity-blackhole-compute-sim) | [Compare six runs](https://portfolio.michaelrusinek.workers.dev/demos/blackhole-simulation/) | [Unity 6 · HLSL · Burst](https://portfolio.michaelrusinek.workers.dev/work/blackhole-simulation/) |
+| [PathDrawer](https://github.com/Mr444-dev/unity-trajectory-pathdrawer) | [Draw a path](https://portfolio.michaelrusinek.workers.dev/demos/pathdrawer/) | [Unity 6 · C# · Geometry](https://portfolio.michaelrusinek.workers.dev/work/pathdrawer/) |
 
 ### Applied ML
 
@@ -88,24 +90,6 @@ I contributed [15 merged pull requests across 12 external repositories](https://
 [All four event entries](https://portfolio.michaelrusinek.workers.dev/hackathons/) · [Devpost](https://devpost.com/Mr444-dev) · [Cerebral Valley](https://cerebralvalley.ai/u/michael_rusinek)
 
 - **itch.io playable builds:** [Acoustic World](https://mr444-dev.itch.io/acoustic-world) is a released Windows C++ demo; [MudRunner Terra // DOTS](https://mr444-dev.itch.io/mudrunner-terra-dots), [OPTIC-PRISM DOTS](https://mr444-dev.itch.io/optic-prism-dots), and [NEURO-ARENA // DOTS](https://mr444-dev.itch.io/neuro-arena-dots) are browser-playable prototypes and workbenches. See the [full itch.io profile](https://mr444-dev.itch.io/). **FORGE OF SEVEN** is another browser-playable jam prototype; I supplied its original concept and creative direction. Its [itch.io page](https://mr444-dev.itch.io/forge-of-seven) discloses AI assistance with the title, code, UI, writing and images, plus ElevenLabs-generated voices and audio.
-
-### Blackbox: delivery and duplicate handling
-
-The .NET 10 prototype combines an ASP.NET Core API, PostgreSQL workflow state, a transactional Outbox, Kafka publication and an Inbox projection. The Inbox uses a stable domain EventId and a unique PostgreSQL (consumer_name, message_id) index to avoid applying a duplicate projection update after redelivery. Kafka delivery remains at least once; this is not an exactly-once delivery claim.
-
-### Blackhole: GPU simulation and WebGL fallback
-
-The Unity 6 prototype includes a 1920 by 1080 Game View capture, a tidal disruption event and a WebGL path using CPU Burst with dynamic-mesh rendering at 25,000 particles. Its public benchmark records six CPU Burst and GPU Compute cases on an i3-13100F and GTX 1660 SUPER, with 30 warm-up and 120 measured Editor frames. Another Unity project was running during capture, so whole-frame times include concurrent workload. GPU dispatch values measure CPU command submission, not GPU execution.
-
-### PathDrawer: measured geometry pipeline
-
-PathDrawer includes iterative Ramer-Douglas-Peucker simplification, centripetal Catmull-Rom arc-length resampling, batched terrain queries and Burst ribbon generation. The checked-in Editor report uses 30 measured samples after Burst warm-up on an Intel Core i3-13100F.
-
-| Input points | Total median | Total P95 |
-| ---: | ---: | ---: |
-| 100 | 256.8 µs | 276.5 µs |
-| 500 | 1.854 ms | 2.187 ms |
-| 2,000 | 7.803 ms | 9.430 ms |
 
 ## Why both GitHub and GitLab?
 
