@@ -29,8 +29,10 @@
   <a href="https://gitlab.com/Mr444-dev">GitLab</a> ·
   <a href="https://www.youtube.com/@MichaelRusinek">YouTube</a> ·
   <a href="https://x.com/mrusinek_dev">X</a> ·
-  <a href="https://www.linkedin.com/in/michaelrusinek/">LinkedIn</a>
-  · <a href="https://www.kaggle.com/michaelrusinek">Kaggle</a>
+  <a href="https://www.linkedin.com/in/michaelrusinek/">LinkedIn</a> ·
+  <a href="https://www.kaggle.com/michaelrusinek">Kaggle</a> ·
+  <a href="https://mavenshowcase.com/profile/d8119340-d0c1-702c-d13f-ab6959d273e3">Maven Analytics</a> ·
+  <a href="https://public.tableau.com/app/profile/michael.rusinek/vizzes">Tableau Public</a>
 </p>
 
 <p align="center">
