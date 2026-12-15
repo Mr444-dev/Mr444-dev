@@ -65,7 +65,7 @@ I contributed [16 merged pull requests across 13 external repositories](https://
 
 [Open all seven browser demos](https://portfolio.michaelrusinek.workers.dev/demos/) · [Complete project catalogue](https://portfolio.michaelrusinek.workers.dev/work/)
 
-[Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab)
+**Data & ML** · [Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) · [Read the deadline analysis on Maven](https://mavenshowcase.com/project/58522) · [Download the Tableau workbook](https://github.com/Mr444-dev/ProcureScope/blob/main/tableau/TED%20Deadline%20Coverage.twbx)
 
 | Project | What to try | Implementation |
 | --- | --- | --- |
