@@ -33,7 +33,7 @@
   <a href="https://www.kaggle.com/michaelrusinek">Kaggle</a> ·
   <a href="https://mavenshowcase.com/profile/d8119340-d0c1-702c-d13f-ab6959d273e3">Maven Analytics</a> ·
   <a href="https://public.tableau.com/app/profile/michael.rusinek/vizzes">Tableau Public</a> ·
-  <a href="https://procurescope-michael-rusinek.streamlit.app/">Streamlit</a>
+  <a href="https://share.streamlit.io/user/mr444-dev">Streamlit</a>
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@ I contributed [16 merged pull requests across 13 external repositories](https://
 
 [Open all seven browser demos](https://portfolio.michaelrusinek.workers.dev/demos/) · [Complete project catalogue](https://portfolio.michaelrusinek.workers.dev/work/)
 
-**Data & ML** · [Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) · [Read the deadline analysis on Maven](https://mavenshowcase.com/project/58522) · [Download the Tableau workbook](https://github.com/Mr444-dev/ProcureScope/blob/main/tableau/TED%20Deadline%20Coverage.twbx)
+**Data & ML** · [Run the ProcureScope dashboard on Streamlit](https://procurescope-michael-rusinek.streamlit.app/) · [Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) · [Read the deadline analysis on Maven](https://mavenshowcase.com/project/58522) · [Download the Tableau workbook](https://github.com/Mr444-dev/ProcureScope/blob/main/tableau/TED%20Deadline%20Coverage.twbx)
 
 | Project | What to try | Implementation |
 | --- | --- | --- |
