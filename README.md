@@ -66,19 +66,25 @@ I contributed [16 merged pull requests across 13 external repositories](https://
 <a name="mr-work"></a>
 <h2 align="center"><img src="docs/assets/icon-layers.svg" width="28" height="28" alt=""> Selected work</h2>
 
-[Open all seven browser demos](https://portfolio.michaelrusinek.workers.dev/demos/) · [Complete project catalogue](https://portfolio.michaelrusinek.workers.dev/work/)
+[Open the browser demos](https://portfolio.michaelrusinek.workers.dev/demos/) · [Complete project catalogue](https://portfolio.michaelrusinek.workers.dev/work/)
 
 **Data & ML** · [Run the ProcureScope dashboard on Streamlit](https://procurescope-michael-rusinek.streamlit.app/) · [Run Retention Signals Lab on Hugging Face](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) · [Read the deadline analysis on Maven](https://mavenshowcase.com/project/58522) · [Download the Tableau workbook](https://github.com/Mr444-dev/ProcureScope/blob/main/tableau/TED%20Deadline%20Coverage.twbx)
 
 | Project | What to try | Implementation |
 | --- | --- | --- |
 | [Blackbox](https://github.com/Mr444-dev/blackbox) | [Replay a delivery](https://portfolio.michaelrusinek.workers.dev/demos/blackbox/) | [.NET 10 · PostgreSQL · Kafka](https://portfolio.michaelrusinek.workers.dev/work/blackbox/) |
+| [OmniTwin](https://github.com/Mr444-dev/OmniTwin) | [Compare queue policies](https://portfolio.michaelrusinek.workers.dev/demos/omnitwin/) | [Unity 6 · .NET 10 · WebSockets](https://portfolio.michaelrusinek.workers.dev/work/omnitwin/) |
 | [QuantumBody](https://github.com/Mr444-dev/QuantumBody) | [Explore the replay](https://portfolio.michaelrusinek.workers.dev/demos/quantumbody/) | [C++20 · Rigid bodies · Canvas](https://portfolio.michaelrusinek.workers.dev/work/quantumbody/) |
 | [ProcureScope](https://github.com/Mr444-dev/ProcureScope) | [Explore 142 notices](https://portfolio.michaelrusinek.workers.dev/demos/procurescope/) | [Python · PostgreSQL · dbt · Airflow](https://portfolio.michaelrusinek.workers.dev/work/procurescope/) |
 | [Retention Signals Lab](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) | [Adjust the synthetic cohort](https://huggingface.co/spaces/Mr444dev/retention-signals-lab) | [JavaScript · Logistic regression · Model evaluation](https://portfolio.michaelrusinek.workers.dev/work/retention-signals-lab/) |
 | [Arcglass Engine](https://github.com/Mr444-dev/ArcglassEngine) | [Compose a scene](https://portfolio.michaelrusinek.workers.dev/demos/arcglass-engine/) | [C++20 · Direct3D 12 · Scene files](https://portfolio.michaelrusinek.workers.dev/work/arcglass-engine/) |
 | [Blackhole Compute Simulation](https://github.com/Mr444-dev/unity-blackhole-compute-sim) | [Compare six runs](https://portfolio.michaelrusinek.workers.dev/demos/blackhole-simulation/) | [Unity 6 · HLSL · Burst](https://portfolio.michaelrusinek.workers.dev/work/blackhole-simulation/) |
 | [PathDrawer](https://github.com/Mr444-dev/unity-trajectory-pathdrawer) | [Draw a path](https://portfolio.michaelrusinek.workers.dev/demos/pathdrawer/) | [Unity 6 · C# · Geometry](https://portfolio.michaelrusinek.workers.dev/work/pathdrawer/) |
+
+### Reproduce a result
+
+* **Blackbox.** The first snapshot matched 34 of 85 events to receipts. The next matched all 85. [Inspect the two observations on Kaggle](https://www.kaggle.com/code/michaelrusinek/blackbox-why-kafka-receipts-went-from-34-to-85) or [replay a duplicate delivery on Hugging Face](https://huggingface.co/spaces/Mr444dev/blackbox-delivery-inspector). The replay is synthetic. The receipt counts come from a separate Docker Compose run in CI.
+* **ProcureScope.** Reading tender deadlines at lot level surfaced dates for 87 more notices. All four notices that had a generic deadline also had a conflicting tender date. [Open the notebook](https://github.com/Mr444-dev/ProcureScope/blob/main/databricks/TED_deadline_review.ipynb) to compare the same 142 publications in Databricks or local SQLite.
 
 ### Applied ML
 
