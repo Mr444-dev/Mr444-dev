@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="242" viewBox="0 0 1180 242">
+<title>Blackbox inventory after a repeated request</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#92bbff" stroke-opacity=".14"/></pattern>
+<linearGradient id="navy"><stop stop-color="#1b3974"/><stop offset=".58" stop-color="#101927"/><stop offset="1" stop-color="#0d1926"/></linearGradient>
+</defs>
+<rect width="1180" height="242" rx="18" fill="url(#navy)"/>
+<rect width="1180" height="242" rx="18" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" fill="#eef5ff">
+<text x="44" y="58" font-size="23" letter-spacing="2">MR_ / BLACKBOX</text>
+<g font-size="50" font-weight="700" font-family="Arial,sans-serif" letter-spacing="-2">
+<text x="42" y="127">Measure.</text><text x="42" y="183">Then claim.</text></g>
+<path d="M380 40V202" stroke="#8ab6ff" stroke-opacity=".45"/>
+<g fill="none" stroke-width="3"><path d="M562 133H707m-12-10 12 10-12 10" stroke="#649bff"/><path d="M827 133H972" stroke="#79ebcb" stroke-dasharray="8 7"/><path d="M960 123l12 10-12 10" stroke="#79ebcb"/></g>
+<g transform="translate(505,0)"><text y="57" text-anchor="middle" fill="#b9d1ef" font-size="21">STOCK</text><circle cy="133" r="52" stroke="#649bff" stroke-width="3" fill="#101c33"/><text y="149" font-family="Arial,sans-serif" font-weight="700" font-size="46" text-anchor="middle" fill="#ffffff">12</text></g><g transform="translate(770,0)"><text y="57" text-anchor="middle" fill="#b9d1ef" font-size="21">RESERVE 3</text><circle cy="133" r="52" stroke="#649bff" stroke-width="3" fill="#101c33"/><text y="149" font-family="Arial,sans-serif" font-weight="700" font-size="46" text-anchor="middle" fill="#ffffff">9</text></g><g transform="translate(1035,0)"><text y="57" text-anchor="middle" fill="#b9d1ef" font-size="21">RETRY</text><circle cy="133" r="52" stroke="#79ebcb" stroke-width="3" fill="#101c33"/><text y="149" font-family="Arial,sans-serif" font-weight="700" font-size="46" text-anchor="middle" fill="#ffffff">9</text></g>
+<text x="900" y="218" fill="#79ebcb" font-size="21" text-anchor="middle">Same request ID · one reservation</text>
+</g></svg>

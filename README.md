@@ -1,17 +1,23 @@
+<a href="https://portfolio.michaelrusinek.workers.dev/demos/blackbox/session.html">
+  <picture>
+    <source media="(max-width: 700px)" srcset="docs/assets/stock-mobile.svg">
+    <img width="100%" src="docs/assets/stock-trace.svg" alt="Blackbox inventory trace. Reserve three of twelve units. Retrying the same request leaves nine.">
+  </picture>
+</a>
+
 # Michael (Michał) Rusinek
 
 **Backend Engineer · C# / .NET 10 · PostgreSQL · Kafka**<br>
-I build inventory services and test how they handle retries, delayed messages and concurrent writes.<br>
-Wrocław, Poland · Master’s student in IT in Business · Wrocław University of Economics and Business<br>
+I build .NET services and test what happens when requests repeat or messages arrive late.<br>
+MSc student in IT in Business · Wrocław University of Economics and Business
+
 [**Review my work in 3 minutes ↓**](#what-happens-when-you-retry-an-order) · [Portfolio](https://portfolio.michaelrusinek.workers.dev/) · [Software CV](https://portfolio.michaelrusinek.workers.dev/cv/M_Rusinek_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/michaelrusinek/) · [Email](mailto:michael.rusinek.contact@gmail.com)
 
 ## What happens when you retry an order?
 
-| Time | Open | What to check |
-| :--- | :--- | :--- |
-| 1 min | [Live stock desk](https://portfolio.michaelrusinek.workers.dev/demos/blackbox/session.html) | Start a session, reserve 3 units, then select **Retry last write**. Stock stays at **9 of 12** with one entry in the log. |
-| 1 min | [Blackbox delivery trace](https://github.com/Mr444-dev/blackbox/tree/main/docs/measurements/50003990020) | How can 61 receipts be visible when only 60 events are marked published? Compare the two database snapshots. |
-| 1 min | [My PostgreSQL fix in CAP](https://github.com/dotnetcore/CAP/pull/1823/files) | Read the merged change that lets concurrent cleanup workers skip locked rows. |
+1. **[Try the live stock desk](https://portfolio.michaelrusinek.workers.dev/demos/blackbox/session.html)** · Start a session, reserve three units and select **Retry last write**. The log still shows one reservation.
+2. **[Inspect two PostgreSQL snapshots](https://github.com/Mr444-dev/blackbox/tree/main/docs/measurements/50003990020)** · Why were 61 receipts visible when only 60 events were marked as published?
+3. **[Read my merged CAP change](https://github.com/dotnetcore/CAP/pull/1823/files)** · See how cleanup workers skip rows locked by another transaction.
 
 The stock desk runs in a private 15 minute session on Cloudflare Durable Objects. The delivery trace comes from a separate Docker Compose run of [Blackbox](https://github.com/Mr444-dev/blackbox) with .NET, PostgreSQL, Kafka and synthetic orders.
 
@@ -36,10 +42,10 @@ The stock desk runs in a private 15 minute session on Cloudflare Durable Objects
 ## Data and distributed systems
 
 **[ProcureScope](https://github.com/Mr444-dev/ProcureScope)** · Python, PostgreSQL, dbt, Airflow<br>
-Which procurement deadlines disappear when a query ignores individual lots? [Explore TED notices](https://portfolio.michaelrusinek.workers.dev/demos/procurescope/) or [run the SQL analysis](https://github.com/Mr444-dev/ProcureScope/blob/main/databricks/TED_deadline_review.ipynb).
+Which procurement deadlines disappear when a query ignores individual lots? [Watch 30 seconds](https://portfolio.michaelrusinek.workers.dev/media/procurescope.mp4) · [Explore TED notices](https://portfolio.michaelrusinek.workers.dev/demos/procurescope/) or [run the SQL analysis](https://github.com/Mr444-dev/ProcureScope/blob/main/databricks/TED_deadline_review.ipynb).
 
 **[OmniTwin](https://github.com/Mr444-dev/OmniTwin)** · .NET 10, WebSockets, Unity<br>
-[Compare queue policies](https://portfolio.michaelrusinek.workers.dev/demos/omnitwin/) for five simulated agents. Submitted as Omni at the [Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4371). [Watch the demo](https://www.youtube.com/watch?v=Hw48FCp-BRM).
+[Watch 30 seconds](https://portfolio.michaelrusinek.workers.dev/media/omnitwin.mp4) · [Compare queue policies](https://portfolio.michaelrusinek.workers.dev/demos/omnitwin/) for five simulated agents. Submitted as Omni at the [Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4371). [Hackathon presentation](https://www.youtube.com/watch?v=Hw48FCp-BRM).
 
 ## More to explore
 
