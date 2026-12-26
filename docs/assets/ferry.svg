@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" role="img" aria-labelledby="title">
+<title id="title">SaveFerry. Can a returning player still reach the beacon?</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#08152b"/><stop offset="1" stop-color="#185673"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#ffce80" stop-opacity="0"/><stop offset="1" stop-color="#ffce80" stop-opacity=".85"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#92bbff" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="960" height="270" rx="14" fill="#081526"/>
+<path fill="url(#sky)" d="M0 16Q0 0 16 0H944Q960 0 960 16V193H0Z"/>
+<path fill="url(#grid)" d="M0 0H960V270H0Z"/>
+<path fill="#102e49" d="M466 193L614 130 647 148 714 111 786 164 890 144 960 156V193Z"/>
+<path d="M818 68L450 147 490 99Z" fill="url(#beam)"/>
+<path d="M725 196L770 161 814 146 890 156 933 184H960V229H736Z" fill="#071729"/>
+<path d="M802 154L811 75H829L838 154Z" fill="#e1e9e9"/>
+<path d="M808 94H832L834 114H806Z" fill="#e36b48"/>
+<path d="M804 75H836M804 60L820 45 836 60Z" stroke="#071729" stroke-width="5"/>
+<path d="M810 62H830V74H810Z" fill="#ffd385"/>
+<path fill="#071729" d="M545 163H692L674 188H565Z"/>
+<path d="M568 154H667V162H568Z M583 136H643V152H583Z" fill="#cee0eb"/>
+<path d="M590 144H634M580 158H654" stroke="#0c253d" stroke-width="5" stroke-dasharray="8 5"/>
+<path d="M553 173H686" stroke="#ffb766" stroke-width="4"/>
+<path d="M531 202H722M563 212H639M688 217H753M774 226H866M800 239H843" stroke="#4699b9" stroke-width="3" stroke-linecap="round"/>
+<g fill="#eaf4ff" font-family="Arial,sans-serif"><text x="40" y="46" font-family="monospace" font-size="17" letter-spacing="3" fill="#86dbea">CODEGEIST  /  2026</text>
+<text x="38" y="104" font-size="54" font-weight="700">SaveFerry</text>
+<text x="40" y="150" font-size="24">Two patches pass. One player gets stuck.</text>
+<rect x="40" y="193" width="296" height="50" rx="6" fill="#ffcc84"/>
+<text x="60" y="225" font-weight="bold" font-size="21" fill="#091a31">Find the broken save →</text></g></svg>

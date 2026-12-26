@@ -13,6 +13,8 @@ MSc student in IT in Business · Wrocław University of Economics and Business
 
 [**Review my work in 3 minutes ↓**](#what-happens-when-you-retry-an-order) · [Portfolio](https://portfolio.michaelrusinek.workers.dev/) · [Software CV](https://portfolio.michaelrusinek.workers.dev/cv/M_Rusinek_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/michaelrusinek/) · [Email](mailto:michael.rusinek.contact@gmail.com)
 
+[Play a release puzzle](#can-you-spot-the-broken-save) · [Hackathons](#hackathons-and-game-jams) · [Playable projects](#play-in-your-browser) · [Devpost](https://devpost.com/Mr444-dev) · [itch.io](https://mr444-dev.itch.io/)
+
 ## What happens when you retry an order?
 
 1. **[Try the live stock desk](https://portfolio.michaelrusinek.workers.dev/demos/blackbox/session.html)** · Start a session, reserve three units and select **Retry last write**. The log still shows one reservation.
@@ -65,17 +67,46 @@ I co-designed and programmed [Humanity’s Last Stand](https://portfolio.michael
 
 </details>
 
+## Can you spot the broken save?
+
+[![SaveFerry. Two patches pass. One player gets stuck. Find the broken save.](docs/assets/ferry.svg)](https://portfolio.michaelrusinek.workers.dev/hackathons/#saveferry)
+
+A ferry takes players to an island. One patch retires the keeper. Another locks the beacon and gives passengers a pass when they board. Both changes pass QA in isolation. **Which player gets stuck when they ship together?**
+
+[Play the checkpoint puzzle](https://portfolio.michaelrusinek.workers.dev/hackathons/#saveferry) · [Inspect the Forge submission](https://devpost.com/software/saveferry)
+
 <details>
-<summary><strong>Hackathons and game jams</strong> · CloakDesk, CORE SHIFT and more</summary>
+<summary>Reveal the regression and the test I would keep</summary>
 
-* [CloakDesk](https://portfolio.michaelrusinek.workers.dev/work/cloakdesk/) · BuildHybridAI 2026. A local review step for incident logs. Editing the approved text requires a fresh decision. [Entry](https://devpost.com/software/cloakdesk) · [Video](https://www.youtube.com/watch?v=ohsPrLC9mJg)
-* [CORE SHIFT](https://itch.io/jam/game-off-2026/rate/5495956) · GitHub Game Off 2026. [Source](https://github.com/Mr444-dev/CORE-SHIFT---gameoff-github)
+Load a save made on the island before the update. The ferry only goes one way. The keeper who could issue the missing pass is gone. Starting a new game hides the bug.
 
-**FORGE OF SEVEN** is another browser-playable jam prototype; I supplied its original concept and creative direction. Its [itch.io page](https://mr444-dev.itch.io/forge-of-seven) discloses AI assistance with the title, code, UI, writing and images, plus ElevenLabs-generated voices and audio.
-
-[Event history](https://portfolio.michaelrusinek.workers.dev/hackathons/) · [Devpost](https://devpost.com/Mr444-dev)
+Replay that checkpoint with the original rules, patch A, patch B and both patches together. Only the combined release blocks the route. Grant a pass to the affected save and verify that the door opens. Keep the fresh save and an existing pass holder as controls.
 
 </details>
+
+## Hackathons and game jams
+
+| Event | What I worked on | Evidence |
+| :--- | :--- | :--- |
+| Atlassian Codegeist 2026 | **SaveFerry** compares the effects of Jira changes on saved games. | [Devpost](https://devpost.com/software/saveferry) |
+| Meta Global AI Developer Hackathon | **OmniTwin**, submitted as Omni, shares a tabletop map across five agents. | [Official gallery](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4371) · [Presentation](https://www.youtube.com/watch?v=Hw48FCp-BRM) |
+| BuildHybridAI 2026 | **CloakDesk** requires fresh approval if a reviewed incident log changes before cloud analysis. | [Devpost](https://devpost.com/software/cloakdesk) · [Video](https://www.youtube.com/watch?v=ohsPrLC9mJg) |
+| GitHub Game Off 2026 | **CORE SHIFT** lets players steal enemy frames to counter incoming attacks. | [Jam build](https://itch.io/jam/game-off-2026/rate/5495956) · [Source](https://github.com/Mr444-dev/CORE-SHIFT---gameoff-github) |
+| Official Unity Game Jam 2026 | **FORGE OF SEVEN**. I supplied the concept and creative direction. The project page credits AI assistance with the title, code, UI, writing, images and ElevenLabs audio. | [Jam entry](https://itch.io/jam/official-unity-game-jam-2026/rate/5356490) · [Play](https://mr444-dev.itch.io/forge-of-seven) |
+
+[Event history](https://portfolio.michaelrusinek.workers.dev/hackathons/) · [Devpost activity](https://devpost.com/Mr444-dev/challenges) also lists [Cloud9 × JetBrains](https://cloud9.devpost.com/) and [QNX Global Hackathon](https://qnx.devpost.com/). I count only published entries in the table.
+
+## Play in your browser
+
+| Pick a system | Try this |
+| :--- | :--- |
+| [CORE SHIFT](https://mr444-dev.itch.io/core-shift-gameoff) | Steal an enemy frame before the attack lands. |
+| [MudRunner Terra](https://mr444-dev.itch.io/mudrunner-terra-dots) | Drive through deformable terrain and watch the suspension respond. |
+| [OPTIC PRISM](https://mr444-dev.itch.io/optic-prism-dots) | Follow light through a prism and inspect how a lens focuses it. |
+| [NEURO ARENA](https://mr444-dev.itch.io/neuro-arena-dots) | Watch neural agents race with simulated lidar. |
+| [FORGE OF SEVEN](https://mr444-dev.itch.io/forge-of-seven) | Time the hammer strikes to forge seven links. |
+
+For a downloadable Unreal Engine C++ demo, [Acoustic World](https://mr444-dev.itch.io/acoustic-world) explores sound propagation through portals and AI perception.
 
 <details>
 <summary><strong>Data notebooks, machine learning and other profiles</strong></summary>
@@ -93,3 +124,13 @@ I co-designed and programmed [Humanity’s Last Stand](https://portfolio.michael
 I collaborate on GitHub and mirror selected projects to [GitLab](https://gitlab.com/Mr444-dev) for a second CI pipeline.
 
 **Contact** · [michael.rusinek.contact@gmail.com](mailto:michael.rusinek.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michaelrusinek/)
+
+<details>
+<summary>One more animation · my GitHub contribution graph</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr444-dev/Mr444-dev/output/github-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Mr444-dev/Mr444-dev/output/github-snake.svg" alt="Animated snake traversing my GitHub contribution grid">
+</picture>
+
+</details>
